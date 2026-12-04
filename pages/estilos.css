@@ -1,0 +1,43 @@
+
+/* GALERÍA DE IMÁGENES */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.imagen-galeria {
+    overflow: hidden;
+    margin: 0;
+    border-radius: 8px;
+    background-color: var(--blanco);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.foto-galeria {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.imagen-galeria figcaption {
+    padding: 15px;
+    color: var(--azul);
+    font-weight: bold;
+}
+
+/* Adaptación para tabletas */
+@media (max-width: 950px) {
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Adaptación para celulares */
+@media (max-width: 650px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}

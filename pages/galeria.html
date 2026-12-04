@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería | Brasil Futebol</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+
+    <style>
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+            width: 100%;
+        }
+
+        .imagen-galeria {
+            overflow: hidden;
+            margin: 0;
+            border-radius: 8px;
+            background-color: #ffffff;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        .foto-galeria {
+            display: block;
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            background-color: #ffffff;
+        }
+
+        .imagen-galeria figcaption {
+            padding: 15px;
+            color: #002776;
+            font-weight: bold;
+        }
+
+        @media (max-width: 950px) {
+            .galeria {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 650px) {
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENLACE PARA SALTAR AL CONTENIDO PRINCIPAL -->
+    <a href="#contenido-principal" class="saltar-contenido">
+        Saltar al contenido principal
+    </a>
+
+    <header class="encabezado">
+        <div class="contenedor barra-navegacion">
+
+            <a href="../index.html" class="marca">
+                <img src="../images/bandera-brasil.png"
+                     alt="Bandera de Brasil"
+                     class="bandera-logo">
+                <span>BRASIL FUTEBOL</span>
+            </a>
+
+            <nav aria-label="Navegación principal">
+                <ul class="menu">
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="seleccion.html">Selección</a></li>
+                    <li><a href="cultura.html">Cultura</a></li>
+                    <li><a href="estadios.html">Estadios</a></li>
+                    <li><a href="galeria.html" aria-current="page">Galería</a></li>
+                    <li>
+                        <a href="#" lang="es">ES</a>
+                        <span aria-hidden="true">|</span>
+                        <a href="#" lang="en">EN</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="contenido-principal">
+
+        <section class="seccion">
+            <div class="contenedor">
+
+                <p class="etiqueta">Imágenes y pasión</p>
+
+                <h1>Galería del fútbol brasileño</h1>
+
+                <p>
+                    El fútbol brasileño es reconocido por su alegría, talento,
+                    historia y pasión. En esta galería se presentan algunas
+                    imágenes que representan la importancia de este deporte
+                    en la cultura de Brasil.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="seccion seccion-verde">
+            <div class="contenedor">
+
+                <h2>Imágenes que representan el fútbol de Brasil</h2>
+
+                <div class="galeria">
+
+                    <figure class="imagen-galeria">
+                        <img src="../images/balon-futbol.jpg"
+                             alt="Balón de fútbol sobre el césped de una cancha"
+                             class="foto-galeria">
+
+                        <figcaption>
+                            El balón como símbolo del fútbol.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="imagen-galeria">
+                        <img src="../images/seleccion-brasil-galeria.jpg"
+                             alt="Selección brasileña celebrando un campeonato"
+                             class="foto-galeria">
+
+                        <figcaption>
+                            La tradición de la selección brasileña.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="imagen-galeria">
+                        <img src="../images/estadio-maracana.jpg"
+                             alt="Vista del estadio Maracaná de Río de Janeiro"
+                             class="foto-galeria">
+
+                        <figcaption>
+                            Estadios históricos de Brasil.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="imagen-galeria">
+                        <img src="../images/hinchada-brasil.jpg"
+                             alt="Aficionados brasileños animando a su selección"
+                             class="foto-galeria">
+
+                        <figcaption>
+                            La energía de las hinchadas.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="imagen-galeria">
+                        <img src="../images/futbol-barrio.jpg"
+                             alt="Personas jugando fútbol en una cancha de barrio"
+                             class="foto-galeria">
+
+                        <figcaption>
+                            El fútbol de barrio.
+                        </figcaption>
+                    </figure>
+
+                    <figure class="imagen-galeria">
+                        <img src="../images/jugadores-historicos.jpg"
+                             alt="Grandes figuras históricas del fútbol brasileño"
+                             class="foto-galeria">
+
+                        <figcaption>
+                            Jugadores que hicieron historia.
+                        </figcaption>
+                    </figure>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <p>Brasil Futebol &copy; 2026</p>
+            <p>Proyecto académico - Programación Web 213025</p>
+        </div>
+    </footer>
+
+</body>
+</html>

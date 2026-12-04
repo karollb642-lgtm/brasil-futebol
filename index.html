@@ -1,0 +1,513 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Brasil Futebol: historia, cultura, selección, leyendas y pasión por el fútbol brasileño.">
+
+    <meta name="theme-color" content="#006b2d">
+
+    <title>Brasil Futebol | Inicio</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <a href="#contenido-principal" class="saltar-contenido">
+        Saltar al contenido principal
+    </a>
+
+    <!-- ENCABEZADO Y MENU -->
+    <header class="encabezado">
+        <div class="contenedor barra-navegacion">
+
+            <a href="index.html" class="marca"
+                aria-label="Brasil Futebol, página de inicio">
+
+                <img
+                    class="bandera-marca"
+                    src="images/bandera-brasil.png"
+                    alt="Bandera de Brasil"
+                    width="40"
+                    height="28"
+                    decoding="async"
+                >
+
+                <span>BRASIL FUTEBOL</span>
+            </a>
+
+            <nav aria-label="Navegación principal">
+                <ul class="menu">
+
+                    <li>
+                        <a href="index.html" aria-current="page">Inicio</a>
+                    </li>
+
+                    <li>
+                        <a href="pages/historia.html">Historia</a>
+                    </li>
+
+                    <li>
+                        <a href="pages/seleccion.html">Selección</a>
+                    </li>
+
+                    <!-- MENU DESPLEGABLE -->
+                    <li class="menu-desplegable">
+
+                        <a href="pages/cultura.html"
+                            class="enlace-desplegable"
+                            aria-haspopup="true"
+                            aria-expanded="false">
+                            Cultura ▼
+                        </a>
+
+                        <ul class="submenu">
+
+                            <li>
+                                <a href="pages/cultura.html">
+                                    Cultura brasileña
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="pages/galeria.html">
+                                    Galería de imágenes
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li>
+                        <a href="pages/estadios.html">Estadios</a>
+                    </li>
+
+                    <li>
+                        <a href="pages/galeria.html">Galería</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="contenido-principal" tabindex="-1">
+
+        <!-- SECCION PRINCIPAL -->
+        <section class="hero" aria-labelledby="titulo-principal">
+
+            <div class="contenedor hero-contenido">
+
+                <div class="hero-texto">
+
+                    <p class="etiqueta">
+                        Cultura, pasión e identidad
+                    </p>
+
+                    <!-- MENSAJE PERSONALIZADO CON JAVASCRIPT -->
+                    <p id="mensaje-bienvenida"
+                        class="mensaje-bienvenida"
+                        aria-live="polite">
+                        ¡Bienvenido a Brasil Futebol!
+                    </p>
+
+                    <h1 id="titulo-principal">
+                        Brasil Futebol
+                    </h1>
+
+                    <p class="frase-principal">
+                        La pasión que nos une.
+                    </p>
+
+                    <p lang="en" class="frase-secundaria">
+                        The passion that unites us.
+                    </p>
+
+                    <a href="pages/historia.html" class="boton">
+                        Conocer más
+                    </a>
+
+                </div>
+
+                <div class="hero-imagen">
+
+                    <img
+                        class="imagen-seleccion"
+                        src="images/seleccion-brasil.jpg"
+                        alt="Selección brasileña de fútbol"
+                        width="800"
+                        height="600"
+                        fetchpriority="high"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TARJETAS PRINCIPALES -->
+        <section class="seccion"
+            aria-labelledby="titulo-descubre">
+
+            <div class="contenedor">
+
+                <h2 id="titulo-descubre">
+                    Descubre el fútbol brasileño
+                </h2>
+
+                <div class="tarjetas">
+
+                    <article class="tarjeta">
+
+                        <div class="icono-tarjeta" aria-hidden="true">
+
+                            <img
+                                src="images/historia.jpg"
+                                alt=""
+                                style="width: 130px; height: 130px; object-fit: cover; display: block;"
+                            >
+
+                        </div>
+
+                        <h3>Historia</h3>
+
+                        <p>
+                            Conoce los principales momentos del fútbol brasileño
+                            y su evolución a través del tiempo.
+                        </p>
+
+                        <a href="pages/historia.html">
+                            Conocer la historia
+                        </a>
+
+                    </article>
+
+                    <article class="tarjeta">
+
+                        <div class="icono-tarjeta" aria-hidden="true">
+
+                            <img
+                                src="images/seleccion.jpg"
+                                alt=""
+                                style="width: 130px; height: 130px; object-fit: cover; display: block;"
+                            >
+
+                        </div>
+
+                        <h3>Selección</h3>
+
+                        <p>
+                            Descubre sus títulos, jugadores y momentos
+                            importantes en las competiciones internacionales.
+                        </p>
+
+                        <a href="pages/seleccion.html">
+                            Conocer la selección
+                        </a>
+
+                    </article>
+
+                    <article class="tarjeta">
+
+                        <div class="icono-tarjeta" aria-hidden="true">
+
+                            <img
+                                src="images/cultura.jpg"
+                                alt=""
+                                style="width: 130px; height: 130px; object-fit: cover; display: block;"
+                            >
+
+                        </div>
+
+                        <h3>Cultura</h3>
+
+                        <p>
+                            Explora las hinchadas, los barrios y las
+                            celebraciones que rodean al fútbol brasileño.
+                        </p>
+
+                        <a href="pages/cultura.html">
+                            Explorar la cultura
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CULTURA DEL FUTBOL -->
+        <section class="seccion seccion-verde"
+            aria-labelledby="titulo-cultura">
+
+            <div class="contenedor">
+
+                <h2 id="titulo-cultura">
+                    El fútbol como cultura
+                </h2>
+
+                <p class="introduccion-seccion">
+                    El fútbol forma parte de la identidad de muchas
+                    comunidades brasileñas y une a personas de diferentes
+                    edades y lugares.
+                </p>
+
+                <div class="cuadricula-cultura">
+
+                    <article class="tarjeta-cultura">
+
+                        <img
+                            src="images/hinchadas.jpg"
+                            alt="Aficionados brasileños animando a su equipo"
+                            class="imagen-historia"
+                            loading="lazy"
+                            width="800"
+                            height="600"
+                        >
+
+                        <h3>Hinchadas</h3>
+
+                        <p>
+                            Banderas, cantos, colores y celebraciones
+                            que acompañan al fútbol brasileño. Las hinchadas
+                            representan la alegría, la unión y la pasión
+                            de los aficionados por sus equipos.
+                        </p>
+
+                    </article>
+
+                    <article class="tarjeta-cultura">
+
+                        <img
+                            src="images/futbol-barrio.jpg"
+                            alt="Personas jugando fútbol en una cancha de barrio"
+                            class="imagen-historia"
+                            loading="lazy"
+                            width="800"
+                            height="600"
+                        >
+
+                        <h3>Fútbol de barrio</h3>
+
+                        <p>
+                            El deporte como parte de los espacios
+                            cotidianos y comunitarios. En los barrios,
+                            el fútbol une a niños, jóvenes y adultos
+                            alrededor de una misma pasión.
+                        </p>
+
+                    </article>
+
+                    <article class="tarjeta-cultura">
+
+                        <img
+                            src="images/estadios.jpg"
+                            alt="Vista del estadio Maracanã en Río de Janeiro, Brasil"
+                            class="imagen-historia"
+                            loading="lazy"
+                            width="800"
+                            height="600"
+                        >
+
+                        <h3>Estadios históricos</h3>
+
+                        <p>
+                            Los estadios brasileños representan la historia
+                            y la pasión por el fútbol. Lugares como el
+                            Maracanã han sido escenarios de grandes partidos,
+                            campeonatos y momentos inolvidables que permanecen
+                            en la memoria de los aficionados.
+                        </p>
+
+                    </article>
+
+                    <article class="tarjeta-cultura">
+
+                        <img
+                            src="images/momentos-futbol.jpg"
+                            alt="Jugadores de Brasil celebrando una victoria y levantando un trofeo"
+                            class="imagen-historia"
+                            loading="lazy"
+                            width="800"
+                            height="600"
+                        >
+
+                        <h3>Momentos emblemáticos</h3>
+
+                        <p>
+                            Acontecimientos que permanecen en la memoria
+                            de los aficionados y que forman parte de la
+                            historia del fútbol brasileño. Sus victorias,
+                            celebraciones y campeonatos representan el
+                            orgullo de todo un país.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <div class="centrar-contenido">
+
+                    <a href="pages/cultura.html" class="boton boton-azul">
+                        Descubrir más sobre la cultura
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CARRUSEL DE IMAGENES -->
+        <section class="seccion carrusel-seccion"
+            aria-labelledby="titulo-carrusel">
+
+            <div class="contenedor">
+
+                <h2 id="titulo-carrusel">
+                    Vive la pasión del fútbol brasileño
+                </h2>
+
+                <p class="introduccion-seccion">
+                    Descubre algunos momentos, escenarios y emociones
+                    que hacen especial al fútbol de Brasil.
+                </p>
+
+                <div class="carrusel" id="carrusel">
+
+                    <div class="carrusel-imagenes">
+
+                        <div class="diapositiva activa">
+
+                            <img
+                                src="images/seleccion-brasil.jpg"
+                                alt="Selección brasileña de fútbol"
+                                width="800"
+                                height="600"
+                            >
+
+                            <div class="texto-diapositiva">
+
+                                <h3>La selección brasileña</h3>
+
+                                <p>
+                                    Una historia llena de talento y campeonatos.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="diapositiva">
+
+                            <img
+                                src="images/hinchadas.jpg"
+                                alt="Aficionados brasileños apoyando a su equipo"
+                                width="800"
+                                height="600"
+                                loading="lazy"
+                            >
+
+                            <div class="texto-diapositiva">
+
+                                <h3>La pasión de las hinchadas</h3>
+
+                                <p>
+                                    El color y la alegría de los aficionados.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="diapositiva">
+
+                            <img
+                                src="images/momentos-futbol.jpg"
+                                alt="Celebración de un momento importante del fútbol"
+                                width="800"
+                                height="600"
+                                loading="lazy"
+                            >
+
+                            <div class="texto-diapositiva">
+
+                                <h3>Momentos inolvidables</h3>
+
+                                <p>
+                                    Celebraciones que hacen parte de la historia.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <button class="control-carrusel anterior"
+                        type="button"
+                        aria-label="Imagen anterior">
+                        &#10094;
+                    </button>
+
+                    <button class="control-carrusel siguiente"
+                        type="button"
+                        aria-label="Imagen siguiente">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <p class="indicador-carrusel"
+                    id="indicador-carrusel"
+                    aria-live="polite">
+                    Imagen 1 de 3
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="pie-pagina">
+
+        <div class="contenedor">
+
+            <p class="nombre-proyecto">
+                Brasil Futebol &copy; 2026
+            </p>
+
+            <p>
+                Proyecto académico - Programación Web 213025
+            </p>
+
+            <p>
+                Elaborado por Karoll Julieth Barrios Gómez
+            </p>
+
+            <p class="nota-accesibilidad">
+                Sitio web diseñado teniendo en cuenta principios
+                de accesibilidad y diseño adaptable.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>
